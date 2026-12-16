@@ -9,6 +9,7 @@
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "assets": "node scripts/run_assets.mjs",
+    "assets:optimize": "python scripts/optimize_assets.py",
     "assets:floorplan": "python scripts/gen_floorplan.py"
   },
   "dependencies": {

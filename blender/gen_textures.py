@@ -1,7 +1,8 @@
 """Bake 10 tileable-style PBR texture sets procedurally with Cycles (albedo / roughness / normal).
 
 Usage: blender -b --factory-startup --python blender/gen_textures.py [-- name1 name2 ...]
-Outputs public/assets/textures/<set>_{albedo,rough,normal}.png (1 UV unit == 1 metre, mirrored at runtime).
+Outputs PNG masters public/assets/textures/<set>_{albedo,rough,normal}.png (1 UV unit == 1 metre, mirrored at runtime);
+scripts/optimize_assets.py converts them to the .webp files the game actually loads.
 """
 import bpy, bmesh, math, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))

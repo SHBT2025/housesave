@@ -92,18 +92,20 @@ npm run preview    # 本地预览生产包 → http://127.0.0.1:4173/
 ```
 scripts/gen_floorplan.py  →  shared/floorplan.json（建筑/房间/门窗/泳池的唯一数据源）
 blender/*.py（bpy 无头）  →  public/assets/models/*.glb     运行时模型（106 个）
-                            public/assets/textures/*.png    程序化贴图（10 套 30 张）
-                            public/assets/thumbs/*.png      菜单缩略图（15 张）
+                            public/assets/textures/*.webp   程序化贴图（10 套 30 张，PNG 烘焙母版压成的 WebP）
+                            public/assets/thumbs/*.webp     菜单缩略图（15 张，256 px WebP，保留透明通道）
                             docs/renders/prev_*.png          Cycles 预览渲染图
                             build/blend/*.blend             中间产物（.gitignore，可随时重建）
+scripts/optimize_assets.py → public/assets/textures|thumbs  PNG 母版 → WebP 压缩（资产重建末尾自动执行）
 scripts/gen_manifest.py   →  shared/asset_manifest.json     GLB 包围盒/材质/三角形清单（运行时用于自动碰撞盒）
 ```
 
 重新生成（需要本机安装 Blender 5.x；默认自动寻找 `D:/blender/blender.exe`，否则用环境变量 `BLENDER` 指定）：
 
 ```bash
-npm run assets                                  # 全量重建：textures → arch → car → guests → props → collectibles → manifest
-npm run assets -- arch car                      # 只重建指定分组
+npm run assets                                  # 全量重建：textures → arch → car → guests → props → collectibles → manifest → WebP 压缩
+npm run assets -- arch car                      # 只重建指定分组（结束后同样自动做 WebP 压缩）
+npm run assets:optimize                         # 只把残留的 PNG 贴图/缩略图母版转成 WebP
 npm run assets:floorplan                        # 只重建 shared/floorplan.json（改了建筑尺寸后再重建 arch/props）
 # 等价的手动命令：
 BLENDER=/path/to/blender npm run assets
@@ -112,12 +114,12 @@ blender -b --factory-startup --python blender/build_all.py -- arch
 
 | 生成器 | 产出 | 说明 |
 | --- | --- | --- |
-| `blender/gen_textures.py` | 10 套 PBR 贴图（albedo / normal / rough） | 大理石、水磨石、木地板、泳池砖、热带墙纸等，纯程序化绘制 |
+| `blender/gen_textures.py` | 10 套 PBR 贴图（albedo / normal / rough） | 大理石、水磨石、木地板、泳池砖、热带墙纸等，纯程序化绘制；烘焙出 PNG 母版后由 `scripts/optimize_assets.py` 压成 WebP（15.9 MB → 0.6 MB） |
 | `blender/gen_arch.py` | `arch_B1..4F.glb` | 每层整栋建筑（外墙、隔墙、门窗、踢脚线、吊顶、泳池池体与马赛克、灯光点位）合并为单网格 |
 | `blender/gen_car.py` | `car.glb` | 主角：1:24 仿真遥控越野车（车身、防滚架、避震、四轮、灯组、尾翼） |
 | `blender/gen_guests.py` | `guest_<8 位客人>.glb` | 分段可动角色（Root/Hips/Body/Head + 四肢 + 手掌脚掌，共 12 节点），八种发型、多材质泳装配饰 |
 | `blender/gen_props_lounge.py` `gen_props_pool.py` `gen_props_party.py` `gen_props_suite.py` | 77 个道具 GLB | 家具、灯具、酒水餐点、泳池用品、绿植、健身/影音设备等 |
-| `blender/gen_collectibles.py` | 15 个宝贝 GLB + 菜单缩略图 | 金菠萝、香槟王、复古麦克风…… |
+| `blender/gen_collectibles.py` | 15 个宝贝 GLB + 菜单缩略图 | 金菠萝、香槟王、复古麦克风……；缩略图 480 px PNG 母版经 `scripts/optimize_assets.py` 缩成 256 px WebP（2.3 MB → 0.1 MB） |
 | `scripts/gen_manifest.py` | `shared/asset_manifest.json` | 扫描所有 GLB 写入世界包围盒、材质、三角形数 |
 
 更多约定（坐标系、材质命名、导出规范）见 [blender/GUIDE.md](blender/GUIDE.md)。

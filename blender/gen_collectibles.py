@@ -1,7 +1,8 @@
 """Blender 5.2 generator: 15 luxury "collectible" hidden-object props for the villa party game.
 Run:  "D:/blender/blender.exe" -b --factory-startup --python blender/gen_collectibles.py
 Optional filter for quick tests:  ... -- golden_pineapple diamond_ring
-Outputs: public/assets/models/<key>.glb  +  public/assets/thumbs/<key>.png (Cycles, 480x480 RGBA)
+Outputs: public/assets/models/<key>.glb  +  public/assets/thumbs/<key>.png (Cycles, 480x480 RGBA PNG master;
+scripts/optimize_assets.py resizes + converts it to the 256 px .webp thumbnail the game loads)
 Conventions: Z up, front faces -Y, origin at footprint centre on the ground (z=0), sizes 0.10-0.22 m.
 """
 import sys, os, math

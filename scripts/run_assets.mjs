@@ -23,4 +23,10 @@ if (r.error) {
   console.error(`[assets] cannot start Blender (${r.error.message}). Install Blender or set BLENDER=/path/to/blender`);
   process.exit(1);
 }
+// compress the freshly baked PNG masters (textures + menu thumbnails) into the WebP files the game loads
+if (r.status === 0) {
+  const py = process.platform === 'win32' ? 'python' : 'python3';
+  const o = spawnSync(py, [join(root, 'scripts', 'optimize_assets.py')], { cwd: root, stdio: 'inherit' });
+  if (o.error || o.status !== 0) console.warn('[assets] WebP optimisation did not complete; run "npm run assets:optimize" manually');
+}
 process.exit(r.status ?? 1);

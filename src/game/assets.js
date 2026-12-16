@@ -6,7 +6,7 @@ import FLOORPLAN from '../../shared/floorplan.json';
 export const BASE = (import.meta.env.BASE_URL || '/').replace(/\/?$/, '/');
 export const manifest = MANIFEST;
 export const floorplan = FLOORPLAN;
-export const thumbUrl = (id) => `${BASE}assets/thumbs/${id}.png`;
+export const thumbUrl = (id) => `${BASE}assets/thumbs/${id}.webp`;
 
 const TEX_SETS = ['marble_white', 'marble_black', 'terrazzo_cream', 'concrete_floor', 'wood_walnut', 'wood_oak', 'wood_teak', 'stone_slate', 'pool_tile', 'wallpaper_tropical'];
 
@@ -33,7 +33,7 @@ export class Assets {
     const texJobs = [];
     for (const set of TEX_SETS) {
       for (const kind of ['albedo', 'rough', 'normal']) {
-        const url = `${BASE}assets/textures/${set}_${kind}.png`;
+        const url = `${BASE}assets/textures/${set}_${kind}.webp`;
         texJobs.push(texLoader.loadAsync(url).then((t) => {
           t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping;
           t.anisotropy = this.maxAniso;
