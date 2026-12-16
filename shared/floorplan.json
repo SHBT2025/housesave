@@ -1,0 +1,1419 @@
+{
+  "villa": {
+    "name": "蔚蓝湾 · 派对别墅",
+    "halfW": 19.0,
+    "halfD": 12.0,
+    "wallH": 3.5,
+    "outerWall": 0.4,
+    "innerWall": 0.3,
+    "corridorHalf": 2.1,
+    "corridorWall": 2.25,
+    "innerHalfW": 18.6,
+    "innerHalfD": 11.6,
+    "elevatorPad": {
+      "x": 16.6,
+      "z": 0.0,
+      "radius": 1.05
+    },
+    "yard": {
+      "x0": -13.5,
+      "x1": 13.5,
+      "z0": 12.0,
+      "z1": 30.0,
+      "doorX": 0.0,
+      "doorWidth": 2.6
+    }
+  },
+  "floors": [
+    {
+      "id": "B1",
+      "index": 0,
+      "short": "B1",
+      "name": "地下一层 · 地下狂欢基地",
+      "theme": "basement",
+      "sky": "neonNight",
+      "wallMat": "plaster_warm",
+      "ceilingMat": "plaster_warm",
+      "runnerMat": "velvet_burgundy",
+      "corridor": {
+        "id": "B1_corridor",
+        "name": "霓虹长廊",
+        "template": "corridor",
+        "row": "corridor",
+        "x0": -18.6,
+        "x1": 18.6,
+        "z0": -2.1,
+        "z1": 2.1,
+        "cx": 0.0,
+        "cz": 0.0,
+        "w": 37.2,
+        "d": 4.2,
+        "floorMat": "concrete_floor",
+        "runnerMat": "velvet_burgundy",
+        "elevator": {
+          "x": 16.6,
+          "z": 0.0
+        },
+        "stair": {
+          "x0": -18.6,
+          "x1": -13.2,
+          "z0": -0.98,
+          "z1": 0.98,
+          "rise": 2.5
+        }
+      },
+      "rooms": [
+        {
+          "id": "garage",
+          "name": "改装车库",
+          "template": "garage",
+          "row": "north",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -9.525,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -14.062,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "concrete_floor",
+          "door": {
+            "x": -14.062,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "cinema",
+          "name": "私人影院",
+          "template": "cinema",
+          "row": "north",
+          "col": 1,
+          "x0": -9.225,
+          "x1": -0.15,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -4.687,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "carpet_plum",
+          "door": {
+            "x": -4.687,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "cellar",
+          "name": "藏酒窖",
+          "template": "cellar",
+          "row": "north",
+          "col": 2,
+          "x0": 0.15,
+          "x1": 9.225,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 4.688,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "stone_slate",
+          "door": {
+            "x": 4.688,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "gym",
+          "name": "霓虹健身房",
+          "template": "gym",
+          "row": "north",
+          "col": 3,
+          "x0": 9.525,
+          "x1": 18.6,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 14.063,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "concrete_floor",
+          "door": {
+            "x": 14.063,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "arcade",
+          "name": "街机电玩城",
+          "template": "arcade",
+          "row": "south",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -6.4,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": -12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "terrazzo_dark",
+          "door": {
+            "x": -12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "spa",
+          "name": "地下汤泉馆",
+          "template": "spa",
+          "row": "south",
+          "col": 1,
+          "x0": -6.1,
+          "x1": 6.1,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 0.0,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "stone_slate",
+          "door": {
+            "x": 0.0,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "dessert",
+          "name": "甜品工坊",
+          "template": "dessert",
+          "row": "south",
+          "col": 2,
+          "x0": 6.4,
+          "x1": 18.6,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "terrazzo_cream",
+          "door": {
+            "x": 12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        }
+      ],
+      "pools": [
+        {
+          "room": "spa",
+          "x0": -2.0,
+          "x1": 2.0,
+          "z0": 7.6,
+          "z1": 10.2,
+          "depth": 0.9,
+          "waterY": -0.16,
+          "kind": "onsen",
+          "coping": 0.26
+        }
+      ],
+      "windows": {}
+    },
+    {
+      "id": "1F",
+      "index": 1,
+      "short": "1F",
+      "name": "一层 · 泳池派对大厅",
+      "theme": "poolside",
+      "sky": "afternoon",
+      "wallMat": "plaster_white",
+      "ceilingMat": "plaster_white",
+      "runnerMat": "runner_aqua",
+      "corridor": {
+        "id": "1F_corridor",
+        "name": "水晶长廊",
+        "template": "corridor",
+        "row": "corridor",
+        "x0": -18.6,
+        "x1": 18.6,
+        "z0": -2.1,
+        "z1": 2.1,
+        "cx": 0.0,
+        "cz": 0.0,
+        "w": 37.2,
+        "d": 4.2,
+        "floorMat": "marble_white",
+        "runnerMat": "runner_aqua",
+        "elevator": {
+          "x": 16.6,
+          "z": 0.0
+        },
+        "stair": {
+          "x0": -18.6,
+          "x1": -13.2,
+          "z0": -0.98,
+          "z1": 0.98,
+          "rise": 2.5
+        }
+      },
+      "rooms": [
+        {
+          "id": "lobby",
+          "name": "水晶玄关",
+          "template": "lobby",
+          "row": "north",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -9.525,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -14.062,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "marble_white",
+          "door": {
+            "x": -14.062,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "living",
+          "name": "环幕客厅",
+          "template": "living",
+          "row": "north",
+          "col": 1,
+          "x0": -9.225,
+          "x1": -0.15,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -4.687,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "marble_white",
+          "door": {
+            "x": -4.687,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "kitchen",
+          "name": "开放厨房",
+          "template": "kitchen",
+          "row": "north",
+          "col": 2,
+          "x0": 0.15,
+          "x1": 9.225,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 4.688,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "terrazzo_cream",
+          "door": {
+            "x": 4.688,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "dining",
+          "name": "香槟餐厅",
+          "template": "dining",
+          "row": "north",
+          "col": 3,
+          "x0": 9.525,
+          "x1": 18.6,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 14.063,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "marble_white",
+          "door": {
+            "x": 14.063,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "bar",
+          "name": "池畔酒吧",
+          "template": "bar",
+          "row": "south",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -6.4,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": -12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "terrazzo_cream",
+          "door": {
+            "x": -12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "pool_terrace",
+          "name": "无边泳池露台",
+          "template": "pool",
+          "row": "south",
+          "col": 1,
+          "x0": -6.1,
+          "x1": 6.1,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 0.0,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "wood_teak",
+          "door": {
+            "x": 0.0,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "sunroom",
+          "name": "阳光花房",
+          "template": "sunroom",
+          "row": "south",
+          "col": 2,
+          "x0": 6.4,
+          "x1": 18.6,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "terrazzo_cream",
+          "door": {
+            "x": 12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        }
+      ],
+      "pools": [
+        {
+          "room": "pool_terrace",
+          "x0": -3.6,
+          "x1": 3.6,
+          "z0": 5.1,
+          "z1": 9.7,
+          "depth": 1.25,
+          "waterY": -0.14,
+          "kind": "main",
+          "coping": 0.34
+        }
+      ],
+      "windows": {
+        "lobby": [
+          {
+            "side": "north",
+            "center": -15.781,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": -12.342,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "living": [
+          {
+            "side": "north",
+            "center": -6.407,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": -2.968,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "kitchen": [
+          {
+            "side": "north",
+            "center": 2.968,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": 6.407,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "dining": [
+          {
+            "side": "north",
+            "center": 12.344,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": 15.783,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "bar": [
+          {
+            "side": "south",
+            "center": -15.55,
+            "width": 3.4,
+            "sill": 0.6,
+            "top": 2.95
+          },
+          {
+            "side": "south",
+            "center": -9.45,
+            "width": 3.4,
+            "sill": 0.6,
+            "top": 2.95
+          }
+        ],
+        "pool_terrace": [
+          {
+            "side": "south",
+            "center": -4.0,
+            "width": 2.6,
+            "sill": 0.12,
+            "top": 3.05
+          },
+          {
+            "side": "south",
+            "center": 4.0,
+            "width": 2.6,
+            "sill": 0.12,
+            "top": 3.05
+          }
+        ],
+        "sunroom": [
+          {
+            "side": "south",
+            "center": 9.633,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          },
+          {
+            "side": "south",
+            "center": 15.367,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          }
+        ]
+      },
+      "yardDoor": {
+        "x": 0.0,
+        "width": 2.6,
+        "height": 2.7
+      }
+    },
+    {
+      "id": "2F",
+      "index": 2,
+      "short": "2F",
+      "name": "二层 · 名流套房层",
+      "theme": "suite",
+      "sky": "goldenHour",
+      "wallMat": "plaster_cream",
+      "ceilingMat": "plaster_cream",
+      "runnerMat": "runner_rose",
+      "corridor": {
+        "id": "2F_corridor",
+        "name": "星光长廊",
+        "template": "corridor",
+        "row": "corridor",
+        "x0": -18.6,
+        "x1": 18.6,
+        "z0": -2.1,
+        "z1": 2.1,
+        "cx": 0.0,
+        "cz": 0.0,
+        "w": 37.2,
+        "d": 4.2,
+        "floorMat": "wood_walnut",
+        "runnerMat": "runner_rose",
+        "elevator": {
+          "x": 16.6,
+          "z": 0.0
+        },
+        "stair": {
+          "x0": -18.6,
+          "x1": -13.2,
+          "z0": -0.98,
+          "z1": 0.98,
+          "rise": 2.5
+        }
+      },
+      "rooms": [
+        {
+          "id": "master",
+          "name": "总统主卧",
+          "template": "bedroom_master",
+          "row": "north",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -9.525,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -14.062,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "wood_walnut",
+          "door": {
+            "x": -14.062,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "closet",
+          "name": "高定衣帽间",
+          "template": "closet",
+          "row": "north",
+          "col": 1,
+          "x0": -9.225,
+          "x1": -0.15,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -4.687,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "carpet_blush",
+          "door": {
+            "x": -4.687,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "bath",
+          "name": "主卫水疗",
+          "template": "bathroom",
+          "row": "north",
+          "col": 2,
+          "x0": 0.15,
+          "x1": 9.225,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 4.688,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "marble_white",
+          "door": {
+            "x": 4.688,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "study",
+          "name": "书香书房",
+          "template": "study",
+          "row": "north",
+          "col": 3,
+          "x0": 9.525,
+          "x1": 18.6,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 14.063,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "wood_walnut",
+          "door": {
+            "x": 14.063,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "suite_a",
+          "name": "玫瑰套房",
+          "template": "suite",
+          "row": "south",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -6.4,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": -12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "wood_oak",
+          "door": {
+            "x": -12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "suite_b",
+          "name": "海景套房",
+          "template": "suite",
+          "row": "south",
+          "col": 1,
+          "x0": -6.1,
+          "x1": 6.1,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 0.0,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "wood_oak",
+          "door": {
+            "x": 0.0,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "salon",
+          "name": "名媛美妆沙龙",
+          "template": "salon",
+          "row": "south",
+          "col": 2,
+          "x0": 6.4,
+          "x1": 18.6,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "marble_white",
+          "door": {
+            "x": 12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        }
+      ],
+      "pools": [],
+      "windows": {
+        "master": [
+          {
+            "side": "north",
+            "center": -15.781,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": -12.342,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "bath": [
+          {
+            "side": "north",
+            "center": 4.688,
+            "width": 2.0,
+            "sill": 1.55,
+            "top": 2.95
+          }
+        ],
+        "study": [
+          {
+            "side": "north",
+            "center": 12.344,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": 15.783,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "suite_a": [
+          {
+            "side": "south",
+            "center": -15.367,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          },
+          {
+            "side": "south",
+            "center": -9.633,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          }
+        ],
+        "suite_b": [
+          {
+            "side": "south",
+            "center": -2.867,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          },
+          {
+            "side": "south",
+            "center": 2.867,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          }
+        ],
+        "salon": [
+          {
+            "side": "south",
+            "center": 9.633,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          },
+          {
+            "side": "south",
+            "center": 15.367,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "3F",
+      "index": 3,
+      "short": "3F",
+      "name": "三层 · 狂欢娱乐层",
+      "theme": "neonClub",
+      "sky": "nightCity",
+      "wallMat": "plaster_charcoal",
+      "ceilingMat": "plaster_charcoal",
+      "runnerMat": "runner_magenta",
+      "corridor": {
+        "id": "3F_corridor",
+        "name": "霓虹长廊",
+        "template": "corridor",
+        "row": "corridor",
+        "x0": -18.6,
+        "x1": 18.6,
+        "z0": -2.1,
+        "z1": 2.1,
+        "cx": 0.0,
+        "cz": 0.0,
+        "w": 37.2,
+        "d": 4.2,
+        "floorMat": "marble_black",
+        "runnerMat": "runner_magenta",
+        "elevator": {
+          "x": 16.6,
+          "z": 0.0
+        },
+        "stair": {
+          "x0": -18.6,
+          "x1": -13.2,
+          "z0": -0.98,
+          "z1": 0.98,
+          "rise": 2.5
+        }
+      },
+      "rooms": [
+        {
+          "id": "club",
+          "name": "主舞池",
+          "template": "club",
+          "row": "north",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -9.525,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -14.062,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "marble_black",
+          "door": {
+            "x": -14.062,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "ktv",
+          "name": "KTV 包厢",
+          "template": "ktv",
+          "row": "north",
+          "col": 1,
+          "x0": -9.225,
+          "x1": -0.15,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -4.687,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "carpet_plum",
+          "door": {
+            "x": -4.687,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "glam_bar",
+          "name": "霓虹酒吧",
+          "template": "bar",
+          "row": "north",
+          "col": 2,
+          "x0": 0.15,
+          "x1": 9.225,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 4.688,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "marble_black",
+          "door": {
+            "x": 4.688,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "vip",
+          "name": "雪茄休息室",
+          "template": "vip_lounge",
+          "row": "north",
+          "col": 3,
+          "x0": 9.525,
+          "x1": 18.6,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 14.063,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "wood_walnut",
+          "door": {
+            "x": 14.063,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "billiard",
+          "name": "桌球俱乐部",
+          "template": "billiard",
+          "row": "south",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -6.4,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": -12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "wood_walnut",
+          "door": {
+            "x": -12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "studio",
+          "name": "网红摄影棚",
+          "template": "photo_studio",
+          "row": "south",
+          "col": 1,
+          "x0": -6.1,
+          "x1": 6.1,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 0.0,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "terrazzo_cream",
+          "door": {
+            "x": 0.0,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "afterparty",
+          "name": "余兴派对厅",
+          "template": "afterparty",
+          "row": "south",
+          "col": 2,
+          "x0": 6.4,
+          "x1": 18.6,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "terrazzo_dark",
+          "door": {
+            "x": 12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        }
+      ],
+      "pools": [],
+      "windows": {
+        "club": [
+          {
+            "side": "north",
+            "center": -15.781,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": -12.342,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "glam_bar": [
+          {
+            "side": "north",
+            "center": 2.968,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": 6.407,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "billiard": [
+          {
+            "side": "south",
+            "center": -15.55,
+            "width": 3.4,
+            "sill": 0.6,
+            "top": 2.95
+          },
+          {
+            "side": "south",
+            "center": -9.45,
+            "width": 3.4,
+            "sill": 0.6,
+            "top": 2.95
+          }
+        ],
+        "studio": [
+          {
+            "side": "south",
+            "center": -3.05,
+            "width": 3.4,
+            "sill": 0.6,
+            "top": 2.95
+          },
+          {
+            "side": "south",
+            "center": 3.05,
+            "width": 3.4,
+            "sill": 0.6,
+            "top": 2.95
+          }
+        ],
+        "afterparty": [
+          {
+            "side": "south",
+            "center": 9.633,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          },
+          {
+            "side": "south",
+            "center": 15.367,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "4F",
+      "index": 4,
+      "short": "4F",
+      "name": "四层 · 天际水疗花园",
+      "theme": "skyGarden",
+      "sky": "sunset",
+      "wallMat": "plaster_white",
+      "ceilingMat": "plaster_white",
+      "runnerMat": "runner_sand",
+      "corridor": {
+        "id": "4F_corridor",
+        "name": "天际长廊",
+        "template": "corridor",
+        "row": "corridor",
+        "x0": -18.6,
+        "x1": 18.6,
+        "z0": -2.1,
+        "z1": 2.1,
+        "cx": 0.0,
+        "cz": 0.0,
+        "w": 37.2,
+        "d": 4.2,
+        "floorMat": "terrazzo_cream",
+        "runnerMat": "runner_sand",
+        "elevator": {
+          "x": 16.6,
+          "z": 0.0
+        },
+        "stair": {
+          "x0": -18.6,
+          "x1": -13.2,
+          "z0": -0.98,
+          "z1": 0.98,
+          "rise": 2.5
+        }
+      },
+      "rooms": [
+        {
+          "id": "sky_bar",
+          "name": "天际酒吧",
+          "template": "sky_bar",
+          "row": "north",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -9.525,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -14.062,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "wood_teak",
+          "door": {
+            "x": -14.062,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "garden",
+          "name": "空中花园",
+          "template": "garden",
+          "row": "north",
+          "col": 1,
+          "x0": -9.225,
+          "x1": -0.15,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": -4.687,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "stone_slate",
+          "door": {
+            "x": -4.687,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "glasshouse",
+          "name": "玻璃花房",
+          "template": "glasshouse",
+          "row": "north",
+          "col": 2,
+          "x0": 0.15,
+          "x1": 9.225,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 4.688,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "terrazzo_cream",
+          "door": {
+            "x": 4.688,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "tea",
+          "name": "下午茶廊",
+          "template": "tea_lounge",
+          "row": "north",
+          "col": 3,
+          "x0": 9.525,
+          "x1": 18.6,
+          "z0": -11.6,
+          "z1": -2.4,
+          "cx": 14.063,
+          "cz": -7.0,
+          "w": 9.075,
+          "d": 9.2,
+          "floorMat": "marble_white",
+          "door": {
+            "x": 14.063,
+            "z": -2.25,
+            "width": 2.2
+          }
+        },
+        {
+          "id": "sunset_deck",
+          "name": "日落观景台",
+          "template": "deck",
+          "row": "south",
+          "col": 0,
+          "x0": -18.6,
+          "x1": -6.4,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": -12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "wood_teak",
+          "door": {
+            "x": -12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "sky_pool",
+          "name": "天际无边泳池",
+          "template": "pool",
+          "row": "south",
+          "col": 1,
+          "x0": -6.1,
+          "x1": 6.1,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 0.0,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "wood_teak",
+          "door": {
+            "x": 0.0,
+            "z": 2.25,
+            "width": 2.6
+          }
+        },
+        {
+          "id": "spa_sky",
+          "name": "云端水疗馆",
+          "template": "spa",
+          "row": "south",
+          "col": 2,
+          "x0": 6.4,
+          "x1": 18.6,
+          "z0": 2.4,
+          "z1": 11.6,
+          "cx": 12.5,
+          "cz": 7.0,
+          "w": 12.2,
+          "d": 9.2,
+          "floorMat": "stone_slate",
+          "door": {
+            "x": 12.5,
+            "z": 2.25,
+            "width": 2.6
+          }
+        }
+      ],
+      "pools": [
+        {
+          "room": "sky_pool",
+          "x0": -3.4,
+          "x1": 3.4,
+          "z0": 4.9,
+          "z1": 9.5,
+          "depth": 1.15,
+          "waterY": -0.12,
+          "kind": "sky",
+          "coping": 0.34
+        }
+      ],
+      "windows": {
+        "sky_bar": [
+          {
+            "side": "north",
+            "center": -15.781,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": -12.342,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "garden": [
+          {
+            "side": "north",
+            "center": -6.407,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": -2.968,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "glasshouse": [
+          {
+            "side": "north",
+            "center": 2.968,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": 6.407,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "tea": [
+          {
+            "side": "north",
+            "center": 12.344,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          },
+          {
+            "side": "north",
+            "center": 15.783,
+            "width": 2.35,
+            "sill": 0.55,
+            "top": 2.95
+          }
+        ],
+        "sunset_deck": [
+          {
+            "side": "south",
+            "center": -15.367,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          },
+          {
+            "side": "south",
+            "center": -9.633,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          }
+        ],
+        "sky_pool": [
+          {
+            "side": "south",
+            "center": -3.333,
+            "width": 2.905,
+            "sill": 0.12,
+            "top": 3.05
+          },
+          {
+            "side": "south",
+            "center": 0.0,
+            "width": 2.905,
+            "sill": 0.12,
+            "top": 3.05
+          },
+          {
+            "side": "south",
+            "center": 3.333,
+            "width": 2.905,
+            "sill": 0.12,
+            "top": 3.05
+          }
+        ],
+        "spa_sky": [
+          {
+            "side": "south",
+            "center": 9.633,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          },
+          {
+            "side": "south",
+            "center": 15.367,
+            "width": 4.0,
+            "sill": 0.28,
+            "top": 3.0
+          }
+        ]
+      }
+    }
+  ]
+}

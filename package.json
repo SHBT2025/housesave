@@ -1,0 +1,21 @@
+{
+  "name": "tiny-party-escape",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "微缩派对：1:24 遥控越野车在五层泳池别墅派对中寻物的 3D 浏览器游戏（Blender 离线资产工厂 + Three.js 运行时）",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "assets": "node scripts/run_assets.mjs",
+    "assets:floorplan": "python scripts/gen_floorplan.py"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "playwright-core": "^1.58.0"
+  }
+}
